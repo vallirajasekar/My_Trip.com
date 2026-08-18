@@ -318,6 +318,8 @@ Create a `.env` file in the project root:
 ```env
 DATABASE_URL=postgresql://user:password@localhost:5432/travel_db
 
+postgresql://sekarrock:FuVRsCTfVBXYnfGT9auCYiJqC2pNMIU4@dpg-da2258tbedkc73d6r3eg-a.oregon-postgres.render.com/agentmemory_2x7s
+
 GROQ_API_KEY=your_groq_api_key
 
 AVIATIONSTACK_API_KEY=your_aviationstack_api_key
@@ -368,7 +370,9 @@ conda create -n travel_python=3.11 -y
 ```bash
 conda activate travel_python=3.11
 ```
+conda create -n travel_python311 python=3.11
 
+conda activate travel_python311
 ### macOS / Linux
 
 ```bash
