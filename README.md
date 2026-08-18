@@ -360,13 +360,13 @@ cd My_Trip.com
 Create a virtual environment:
 
 ```bash
-python -m venv .venv
+conda create -n travel_python=3.11 -y 
 ```
 
 ### Windows
 
 ```bash
-.venv\Scripts\activate
+conda activate travel_python=3.11
 ```
 
 ### macOS / Linux
